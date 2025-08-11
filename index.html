@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tienda de Ropa J&V</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* --- Navbar: mantengo tu estructura original pero con colores morado/rosado/azul --- */
+    .navbar-custom {
+      background: linear-gradient(90deg,#d16ba5 0%, #86a8e7 50%, #5ffbf1 100%);
+    }
+    .navbar-custom .navbar-brand,
+    .navbar-custom .nav-link {
+      color: white !important;
+      font-weight: 500;
+    }
+    .navbar-custom .nav-link:hover { color: #ffd6ff !important; }
+
+    /* hacer icono del toggler blanco cuando el fondo es oscuro */
+    .navbar-custom .navbar-toggler {
+      border-color: rgba(255,255,255,0.25);
+    }
+    .navbar-custom .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+    }
+
+    /* botón de búsqueda en blanco/rosado */
+    .btn-outline-success {
+      color: white;
+      border-color: white;
+    }
+    .btn-outline-success:hover {
+      background-color: #ff6ec7;
+      border-color: #ff6ec7;
+      color: white;
+    }
+
+     html {
+      scroll-behavior: smooth;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- === NAVBAR: mantuve exactamente tu estructura original + clase custom === -->
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary navbar-custom fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">J&V</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+              aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="seleccion.html">Colecciones</a> 
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#productos">Productos Destacados</a> 
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              mas opciones
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#ayuda">Ayuda</a></li>
+              <li><a class="dropdown-item" href="#normas">politica y normas</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#contacto">Contacto</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
+
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sección de bienvenida -->
+<div class="container my-5"
+style="margin-top: 100px;">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <h1 class="mb-4">Bienvenido a J&V</h1>
+      <p>
+        ¿Qué tal? En <strong>J&V</strong> encontrarás lo último en moda, con prendas de alta calidad 
+        y un servicio al cliente excepcional.  
+        Nos apasiona ayudarte a encontrar el estilo que mejor te representa: ropa moderna, 
+        accesorios únicos y mucho más.
+      </p>
+      <p>
+        Te atendemos con dedicación, asesoría personalizada y opciones para todos los gustos.  
+        ¡Descubre lo que tenemos para ti!
+      </p>
+    </div>
+    <div class="col-md-6 text-center">
+      <img src="img/logo-jv.png.jpg" class="img-fluid rounded shadow-sm mb-3" alt="Moda 1">
+    </div>
+  </div>
+</div>
+ 
+<!-- Sección de categorías -->
+<div class="container my-5">
+  <div class="row text-center">
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <img src="img/hombres-index.jpg" class="card-img-top" alt="Moda Hombre">
+        <div class="card-body">
+          <h5 class="card-title">Hombre</h5>
+          <p class="card-text">Ropa moderna y cómoda para él.</p>
+          <a href="#" class="btn btn-outline-primary">Ver más</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <img src="img/mujer-index.jpg" class="card-img-top" alt="Moda Mujer">
+        <div class="card-body">
+          <h5 class="card-title">Mujer</h5>
+          <p class="card-text">Estilo y elegancia para ella.</p>
+          <a href="#" class="btn btn-outline-primary">Ver más</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm">
+        <img src="img/accesorios-index.jpg" class="card-img-top" alt="Accesorios">
+        <div class="card-body">
+          <h5 class="card-title">Accesorios</h5>
+          <p class="card-text">Complementos para tu look.</p>
+          <a href="#" class="btn btn-outline-primary">Ver más</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="productos" class="py-5 text-center">
+  <div class="container">
+    <h2 class="mb-4">Productos Destacados</h2>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/camisa-blan-index.jpg" class="card-img-top" alt="Camiseta Blanca">
+          <div class="card-body">
+            <h5 class="card-title">Camisa Blanca</h5>
+            <p class="card-text">$50.000</p>
+            <a href="#" class="btn btn-primary">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/pant-negro-index.jpg" class="card-img-top" alt="Pantalón Negro">
+          <div class="card-body">
+            <h5 class="card-title">Pantalón Negro</h5>
+            <p class="card-text">$80.000</p>
+            <a href="#" class="btn btn-primary">Comprar</a>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card h-100">
+          <img src="img/gafas-index.jpg" class="card-img-top" alt="Pantalón Negro">
+          <div class="card-body">
+            <h5 class="card-title">Gafas Oscuras</h5>
+            <p class="card-text">$35.000</p>
+            <a href="#" class="btn btn-primary">Comprar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Sección de ayuda -->
+ <section id="ayuda" class="py-5 text-center">
+<div class="container my-5"
+style="margin-top: 100px;">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <h1 class="mb-4">Bienvenido a Ayuda</h1>
+      <p>
+       ¿Necesitas ayuda con algo en <strong>J&V?</strong>  Estamos aquí para asistirte.
+      </p>
+      <p>
+<strong>-Preguntas frecuentes:</strong> ¿Tienes alguna pregunta sobre nuestros productos o servicios? Consulta nuestras preguntas frecuentes para obtener respuestas rápidas y seguir disfrutando de la moda en J&V.
+      </p>
+       <p>
+        <strong>-Envíos y devoluciones:</strong> ¿Necesitas información sobre nuestros tiempos de entrega o políticas de devolución? Consulta nuestra sección de envíos y devoluciones para obtener más información y saber cómo podemos hacer que tu experiencia con J&V sea aún mejor.
+      </p>
+      <p>
+<strong>-Guía de tallas:</strong>  ¿No estás seguro de tu talla? Consulta nuestra guía de tallas para encontrar la que mejor se adapte a ti y lucir increíble con J&V.
+      </p>
+       <p>
+        <strong>-Cuidado de productos:</strong> ¿Quieres saber cómo cuidar tus productos de ropa J&V? Consulta nuestras instrucciones para mantenerlos en buen estado y que duren más tiempo.
+      </p>
+      <p>
+        Si no encuentras la respuesta a tu pregunta, no dudes en contactarnos. Estamos aquí para ayudarte y asegurarnos de que tengas la mejor experiencia posible en J&V.
+      </p>
+
+    </div>
+    <div class="col-md-6 text-center">
+      <img src="img/logo-ayuda-index.jpg" class="img-fluid rounded shadow-sm mb-3" alt="Moda 1">
+    </div>
+  </div>
+</div>
+</section>
+
+
+<!-- Sección de politicas -->
+ <section id="normas" class="py-5 text-center">
+<div class="container my-5"
+style="margin-top: 100px;">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <h1 class="mb-4">Bienvenido a politica y Normas</h1>
+      <p>
+       En <strong>J&V</strong> nos comprometemos a proteger tus derechos y garantizar una experiencia de compra segura y satisfactoria. A continuación, te presentamos nuestras políticas y normas clave:
+      </p>
+      <p>
+<strong>-Política de Privacidad:</strong> Nos tomamos en serio la protección de tus datos personales. Consulta nuestra política de privacidad para saber cómo recopilamos, utilizamos y protegemos tu información.
+      </p>
+       <p>
+        <strong>-Términos y Condiciones:</strong> Antes de realizar una compra en nuestra tienda, es importante que leas y aceptes nuestros términos y condiciones. Esto incluye información sobre pagos, envíos, devoluciones y más.
+      </p>
+      <p>
+<strong>-Política de Devoluciones y Cambios:</strong> ¿No estás satisfecho con tu compra? Consulta nuestra política de devoluciones y cambios para saber cómo puedes devolver o cambiar un producto.
+      </p>
+       <p>
+        <strong>-Pago y Facturación:</strong> Aceptamos varios métodos de pago y nos aseguramos de que tus transacciones sean seguras. Consulta nuestra política de pago y facturación para obtener más información.
+      </p>
+      <p>
+        <strong>-Propiedad Intelectual:</strong> Todo el contenido de nuestra tienda, incluyendo imágenes y textos, es propiedad de J&V. No está permitido reproducir o distribuir nuestro contenido sin permiso previo.
+      </p>
+
+    </div>
+    <div class="col-md-6 text-center">
+      <img src="img/politica-index.jpg" class="img-fluid rounded shadow-sm mb-3" alt="Moda 1">
+    </div>
+  </div>
+</div>
+</section>
+
+
+
+<section id="contacto" class="bg-light py-5">
+  <div class="container text-center">
+    <h2>Contacto</h2>
+    <p>Deja tu mensaje y te responderemos pronto</p>
+    <form action="">
+      <div class="mb-3">
+        <input type="text" class="form-control" placeholder="Nombre">
+      </div>
+      <div class="mb-3">
+        <input type="email" class="form-control" placeholder="email">
+      </div>
+      <div class="mb-3">
+       <textarea name="" class="form-control" id="" placeholder="Mensaje"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Enviar</button>
+    </form>
+  </div>
+</section>
+
+
+<!-- Banner promocional -->
+<div class="alert alert-info text-center mb-0" role="alert">
+  Envío gratis en compras superiores a $100.000 ¡Solo por esta semana!
+</div>
+
+  <!-- Footer -->
+<footer class="bg-dark text-white text-center py-3">
+   2025 Tienda J&V — Todos los derechos reservados.
+</footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>
